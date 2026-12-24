@@ -1,4 +1,5 @@
-FROM golang:1.24-alpine AS build
+# Floating, so rebuilds pick up new Go releases and their security fixes.
+FROM golang:1-alpine AS build
 
 WORKDIR /app
 
